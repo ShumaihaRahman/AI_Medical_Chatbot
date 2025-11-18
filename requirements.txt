@@ -1,0 +1,1 @@
+pip install langchain chromadb sentence-transformers streamlit datasets openai pdfplumber pypdf2
